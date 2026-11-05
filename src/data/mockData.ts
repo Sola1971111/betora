@@ -11,7 +11,7 @@ export const cryptoAddresses: Record<CryptoMethod, CryptoAddress> = {
     id: 'addr-btc',
     method: 'bitcoin',
     network: 'Bitcoin Network',
-    address: 'bc1qdn6vz80lnvkpm2sspfpm29sh632swhas8ct6wr',
+    address: 'bc1qvk0939h5fe3wy9kw905rjh0m56yj6jkmwshrmc',
   },
   usdt: {
     id: 'addr-usdt',
